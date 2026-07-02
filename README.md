@@ -1,2 +1,3 @@
-# my-project
-Web application security testing playbooks and bug bounty resources.
+mkdir my-project
+cd my-project
+git initWeb application security testing playbooks and bug bounty resources.
